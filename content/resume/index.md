@@ -27,7 +27,6 @@ header:
 ## 个人信息
 
 + 卫彬/男/1994
-+ 手机/微信：
 + Github：[https://github.com/xiaobinqt](https://github.com/xiaobinqt)
 + 个人网站：[https://www.xiaobinqt.cn](https://www.xiaobinqt.cn) / [https://xiaobinqt.github.io](https://xiaobinqt.github.io/)
 + Email：[xiaobinqt@163.com](mailto:xiaobinqt@163.com)
